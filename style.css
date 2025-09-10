@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 879px;
+    height: 127px;
+    top: 126px;
+    left: 281px;
+    border-radius: 50px;
+    background: rgba(0, 0, 0, 1);
+    box-shadow: 7px 12px 14px 0px rgba(0, 0, 0, 0.76);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 126px auto;
+
+}
+
+.navbar>h2 {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: rgba(255, 255, 255, 1);
+    text-shadow: 6px 5px 6.5px rgba(255, 255, 255, 0.97);
+}
+
+.contenr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 102px;
+}
+
+.box {
+    position: relative;
+    background-image: url(./assets/image\ 1\ \(1\).png);
+    width: 268px;
+    height: 268px;
+}
+
+.e {
+    width: 104px;
+    height: 104px;
+    background-color: red;
+    position: absolute;
+    top: -40px;
+    right: -30px;
+    border-radius: 50%;
+}
+
+.e>p {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: white;
+    position: absolute;
+    width: 47px;
+    height: 58px;
+    top: 23px;
+    right: 27px;
+    left: 30px;
+}
+
+.box1 {
+    width: 307px;
+    height: 307px;
+    background-image: url(./assets/image\ 2\ \(2\).png);
+    position: relative;
+}
+
+.ee {
+    width: 140px;
+    height: 72px;
+    background-color: red;
+    position: absolute;
+    top: 0;
+    right: -30px;
+    border-radius: 50px;
+}
+
+.ee>p {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: white;
+    position: absolute;
+    width: 47px;
+    height: 58px;
+    top: 7px;
+    right: 31px;
+    left: 31px;
+}
+
+.box2 {
+    width: 326px;
+    height: 326px;
+    background-image: url(./assets/image\ 3\ \(1\).png);
+    position: relative;
+}
+
+.eee {
+    width: 104px;
+    height: 104px;
+    background-color: red;
+    position: absolute;
+    top: 0px;
+    right: -25px;
+    border-radius: 50%;
+}
+
+.eee>p {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    color: white;
+    position: absolute;
+    width: 47px;
+    height: 58px;
+    top: 23px;
+    right: 34px;
+    left: 38px;
+}
+
+.r {
+    margin: 0 300px 229px 220px;
+    display: flex;
+    justify-content: space-between;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    text-align: center;
+
+}
+.l{
+    margin-right: 50px;
+}
